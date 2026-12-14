@@ -22,7 +22,15 @@
 
   let data;
   if (hasHeaders) {
-    data = d3.csvParse(rawData, d3.autoType);
+    data = d3.csvParse(rawData, d3.autoType).map(row => {
+      if (row.PlayerName !== undefined && row.Player === undefined) {
+        row.Player = row.PlayerName;
+      }
+      if (row.ProjectedPoints !== undefined && row.Points === undefined) {
+        row.Points = row.ProjectedPoints;
+      }
+      return row;
+    });
   } else {
     // Parse without headers and add them manually, converting numeric fields
     const rows = rawData.trim().split('\n')

@@ -51,8 +51,8 @@ The rough methodology used for the Leagify charts is this: Each prospect is give
 * 151 - 180 : 6 points
 * 181 - 250 : 5 points
 * 251 - 300 : 2 points
-* 301 - 500 : 1 point
+* 301+      : 1 point
 
-These big board rankings came from [NFL Mock Draft Database YEAR Consensus Big Board](https://www.nflmockdraftdatabase.com/big-boards/YEAR/consensus-big-board-YEAR). Update the year, date range, and other details as appropriate for your data.
+These big board rankings came from the [NFL Stock Exchange YEAR Big Board](https://nflseshow.com/big-board). Update the year, date, and other details as appropriate for your data.
 
-The data is scraped, cleaned, and mushed together with a variety of code, which is available [here](https://github.com/Leagify/prospect-scraper-mddb-2022) for viewing, if you're into that sort of thing.
+The data is scraped, cleaned, and mushed together with a variety of code, which is available [here](https://github.com/zo0o0ot/prospect-scraper-nflse) for viewing, if you're into that sort of thing.

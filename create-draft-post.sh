@@ -141,11 +141,11 @@ The rough methodology used for the Leagify charts is this: Each prospect is give
 * 151 - 180 : 6 points
 * 181 - 250 : 5 points
 * 251 - 300 : 2 points
-* 301 - 500 : 1 point
+* 301+      : 1 point
 
-These big board rankings came from [NFL Mock Draft Database $YEAR Consensus Big Board](https://www.nflmockdraftdatabase.com/big-boards/$YEAR/consensus-big-board-$YEAR), which started posting $YEAR prospect information quite a while ago. The earliest ranks for this draft class were from September $(($YEAR - 2)), and the most current rankings are from $MONTH_NAME $DAY, $(date -d "$DATE" +"%Y" 2>/dev/null || date -j -f "%Y-%m-%d" "$DATE" +"%Y"). Only the value of the player's primary position was considered.
+These big board rankings came from the [NFL Stock Exchange $YEAR Big Board](https://nflseshow.com/big-board), with the most current rankings as of $MONTH_NAME $DAY, $(date -d "$DATE" +"%Y" 2>/dev/null || date -j -f "%Y-%m-%d" "$DATE" +"%Y"). Only the value of the player's primary position was considered.
 
-The data is scraped, cleaned, and mushed together with a variety of code, which is available [here](https://github.com/Leagify/prospect-scraper-mddb-2022) for viewing, if you're into that sort of thing.
+The data is scraped, cleaned, and mushed together with a variety of code, which is available [here](https://github.com/zo0o0ot/prospect-scraper-nflse) for viewing, if you're into that sort of thing.
 EOF
 
 echo ""
